@@ -1,276 +1,96 @@
 {
-  "generatedAt": "2026-12-07T08:11:52.793Z",
+  "generatedAt": "2026-12-08T02:00:00.683Z",
   "sourceMode": "scheduled-static-json",
   "articles": [
     {
-      "slug": "github-1140843380",
-      "title": "mvanhorn/last30days-skill",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "date": "2026-12-07",
+      "slug": "hacker-news-50803352",
+      "title": "Embodied Intelligence: Perspectives on Natural, Artificial, and Hybrid Systems",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://direct.mit.edu/books/oa-edited-volume/6163/Embodied-IntelligenceMultidisciplinary",
+      "date": "2026-12-08",
       "readTime": "3 min",
-      "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "body": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "summary": "Discussion technique autour de Embodied Intelligence: Perspectives on Natural, Artificial, and Hybrid Systems, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Embodied Intelligence: Perspectives on Natural, Artificial, and Hybrid Systems, reperee dans la communaute Hacker News.",
       "tags": [
-        "github",
-        "open-source",
-        "81608-stars"
+        "hacker-news",
+        "tech",
+        "discussion"
       ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
     },
     {
-      "slug": "github-99561213",
-      "title": "sonos/tract",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/sonos/tract",
+      "slug": "hacker-news-50800669",
+      "title": "AI Goes Mainstream – One Hundred Year Study on Artificial Intelligence",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://ai100.stanford.edu/reports/2026-report",
       "date": "2026-12-07",
       "readTime": "3 min",
-      "summary": "Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference",
-      "body": "Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference",
+      "summary": "Discussion technique autour de AI Goes Mainstream – One Hundred Year Study on Artificial Intelligence, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de AI Goes Mainstream – One Hundred Year Study on Artificial Intelligence, reperee dans la communaute Hacker News.",
       "tags": [
-        "github",
-        "open-source",
-        "3153-stars"
+        "hacker-news",
+        "tech",
+        "discussion"
       ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
     },
     {
-      "slug": "github-614765452",
-      "title": "Significant-Gravitas/AutoGPT",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "slug": "hacker-news-50799905",
+      "title": "Huawei Ascend 950DT Matches Nvidia GB300 on MiniMax M4, Which Caches KV on SSDs",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
       "date": "2026-12-07",
       "readTime": "3 min",
-      "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "body": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "summary": "Discussion technique autour de Huawei Ascend 950DT Matches Nvidia GB300 on MiniMax M4, Which Caches KV on SSDs, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Huawei Ascend 950DT Matches Nvidia GB300 on MiniMax M4, Which Caches KV on SSDs, reperee dans la communaute Hacker News.",
       "tags": [
-        "github",
-        "open-source",
-        "188327-stars"
+        "hacker-news",
+        "tech",
+        "discussion"
       ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
     },
     {
-      "slug": "github-1119072163",
-      "title": "billy-enrizky/openbrowser-ai",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/billy-enrizky/openbrowser-ai",
+      "slug": "hacker-news-50796942",
+      "title": "Chemical Biology in the Age of Artificial Intelligence",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://pubs.acs.org/acbcct/article/doi/10.1021/acschembio.6c00553/5471032/Chemical-Biology-in-the-Age-of-Artificial",
       "date": "2026-12-07",
       "readTime": "3 min",
-      "summary": "OpenBrowser is a framework for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, inte...",
-      "body": "OpenBrowser is a framework for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, inte...",
+      "summary": "Discussion technique autour de Chemical Biology in the Age of Artificial Intelligence, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Chemical Biology in the Age of Artificial Intelligence, reperee dans la communaute Hacker News.",
       "tags": [
-        "github",
-        "open-source",
-        "303-stars"
+        "hacker-news",
+        "tech",
+        "discussion"
       ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
     },
     {
-      "slug": "github-810861466",
-      "title": "0xPlaygrounds/rig",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/0xPlaygrounds/rig",
+      "slug": "hacker-news-50793031",
+      "title": "Apple could build an App Store for AI agents",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "date": "2026-12-07",
       "readTime": "3 min",
-      "summary": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
-      "body": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
+      "summary": "Discussion technique autour de Apple could build an App Store for AI agents, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Apple could build an App Store for AI agents, reperee dans la communaute Hacker News.",
       "tags": [
-        "github",
-        "open-source",
-        "9404-stars"
+        "hacker-news",
+        "tech",
+        "discussion"
       ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-734174248",
-      "title": "lakehq/sail",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/lakehq/sail",
-      "date": "2026-12-07",
-      "readTime": "3 min",
-      "summary": "Drop-in Apache Spark replacement written in Rust, unifying batch processing, stream processing, and compute-intensive AI workloads.",
-      "body": "Drop-in Apache Spark replacement written in Rust, unifying batch processing, stream processing, and compute-intensive AI workloads.",
-      "tags": [
-        "github",
-        "open-source",
-        "3539-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-102692863",
-      "title": "onnx/onnx",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/onnx/onnx",
-      "date": "2026-12-07",
-      "readTime": "3 min",
-      "summary": "Open standard for machine learning interoperability",
-      "body": "Open standard for machine learning interoperability",
-      "tags": [
-        "github",
-        "open-source",
-        "21819-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "gdelt-https-ria-ru-20260927-gejts-2120563236-html",
-      "title": "Гейтс : договориться о регулировании ИИ будет сложнее , чем об ограничении ЯО",
-      "category": "Regulation",
-      "source": "GDELT",
-      "sourceUrl": "https://www.gdeltproject.org/data.html",
-      "url": "https://ria.ru/20260927/gejts-2120563236.html",
-      "date": "2026-12-07",
-      "readTime": "3 min",
-      "summary": "ria.ru",
-      "body": "ria.ru",
-      "tags": [
-        "gdelt",
-        "media",
-        "ria.ru"
-      ],
-      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
-    },
-    {
-      "slug": "gdelt-https-www-hani-co-kr-arti-economy-it-1282882-html",
-      "title": "10억불 피해 · 50명 사상 아니면 놔둬라 … 앤트로픽 , 미 AI 규제안 제안",
-      "category": "Regulation",
-      "source": "GDELT",
-      "sourceUrl": "https://www.gdeltproject.org/data.html",
-      "url": "https://www.hani.co.kr/arti/economy/it/1282882.html",
-      "date": "2026-12-07",
-      "readTime": "3 min",
-      "summary": "hani.co.kr",
-      "body": "hani.co.kr",
-      "tags": [
-        "gdelt",
-        "media",
-        "hani.co.kr"
-      ],
-      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
-    },
-    {
-      "slug": "gdelt-https-www-hani-co-kr-arti-international-china-1282935-html",
-      "title": "시진핑 AI 인프라 강조한 날 … 중국 , AI 포함 40개 기술 수출통제 추진",
-      "category": "Regulation",
-      "source": "GDELT",
-      "sourceUrl": "https://www.gdeltproject.org/data.html",
-      "url": "https://www.hani.co.kr/arti/international/china/1282935.html",
-      "date": "2026-12-07",
-      "readTime": "3 min",
-      "summary": "hani.co.kr",
-      "body": "hani.co.kr",
-      "tags": [
-        "gdelt",
-        "media",
-        "hani.co.kr"
-      ],
-      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
-    },
-    {
-      "slug": "gdelt-https-www-pnp-ru-economics-rossiya-i-kitay-dogovorilis-obmenivatsya-opytom-regulirovaniya-iskusstvennogo-intellekta-html",
-      "title": "Россия и Китай договорились обмениваться опытом регулирования искусственного интеллекта",
-      "category": "Regulation",
-      "source": "GDELT",
-      "sourceUrl": "https://www.gdeltproject.org/data.html",
-      "url": "https://www.pnp.ru/economics/rossiya-i-kitay-dogovorilis-obmenivatsya-opytom-regulirovaniya-iskusstvennogo-intellekta.html",
-      "date": "2026-12-07",
-      "readTime": "3 min",
-      "summary": "pnp.ru",
-      "body": "pnp.ru",
-      "tags": [
-        "gdelt",
-        "media",
-        "pnp.ru"
-      ],
-      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
-    },
-    {
-      "slug": "gdelt-https-www-aa-com-tr-tr-bilim-teknoloji-bill-gates-yapay-zeka-duzenlemelerinde-kuresel-uzlasinin-nukleer-gorusmelerden-zor-olacagini-soyledi-4070928",
-      "title": "Bill Gates yapay zeka düzenlemelerinde küresel uzlaşının , nükleer görüşmelerden zor olacağını söyledi",
-      "category": "Regulation",
-      "source": "GDELT",
-      "sourceUrl": "https://www.gdeltproject.org/data.html",
-      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/bill-gates-yapay-zeka-duzenlemelerinde-kuresel-uzlasinin-nukleer-gorusmelerden-zor-olacagini-soyledi/4070928",
-      "date": "2026-12-07",
-      "readTime": "3 min",
-      "summary": "aa.com.tr",
-      "body": "aa.com.tr",
-      "tags": [
-        "gdelt",
-        "media",
-        "aa.com.tr"
-      ],
-      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
-    },
-    {
-      "slug": "gdelt-https-ria-ru-20260927-tramp-2120591406-html",
-      "title": "Трамп встретится с гендиректором Anthropic , пишет Bloomberg",
-      "category": "Regulation",
-      "source": "GDELT",
-      "sourceUrl": "https://www.gdeltproject.org/data.html",
-      "url": "https://ria.ru/20260927/tramp-2120591406.html",
-      "date": "2026-12-07",
-      "readTime": "3 min",
-      "summary": "ria.ru",
-      "body": "ria.ru",
-      "tags": [
-        "gdelt",
-        "media",
-        "ria.ru"
-      ],
-      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
-    },
-    {
-      "slug": "gdelt-https-www-politika-rs-scc-clanak-789533-tramp-naredio-promenu-naziva-za-vestacku-inteligenciju",
-      "title": "Трамп наредио промену назива за вештачку интелигенцију",
-      "category": "Regulation",
-      "source": "GDELT",
-      "sourceUrl": "https://www.gdeltproject.org/data.html",
-      "url": "https://www.politika.rs/scc/clanak/789533/tramp-naredio-promenu-naziva-za-vestacku-inteligenciju",
-      "date": "2026-12-07",
-      "readTime": "3 min",
-      "summary": "politika.rs",
-      "body": "politika.rs",
-      "tags": [
-        "gdelt",
-        "media",
-        "politika.rs"
-      ],
-      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
-    },
-    {
-      "slug": "gdelt-https-www-haber7-com-teknoloji-haber-3663167-bill-gatesten-dunyaya-yapay-zeka-uyarisi-nukleerden-cok-daha-tehlikeli-bir-cag-basliyor",
-      "title": "Bill Gatesten dünyaya yapay zeka uyarısı : Nükleerden çok daha tehlikeli bir çağ başlıyor",
-      "category": "Regulation",
-      "source": "GDELT",
-      "sourceUrl": "https://www.gdeltproject.org/data.html",
-      "url": "https://www.haber7.com/teknoloji/haber/3663167-bill-gatesten-dunyaya-yapay-zeka-uyarisi-nukleerden-cok-daha-tehlikeli-bir-cag-basliyor",
-      "date": "2026-12-07",
-      "readTime": "3 min",
-      "summary": "haber7.com",
-      "body": "haber7.com",
-      "tags": [
-        "gdelt",
-        "media",
-        "haber7.com"
-      ],
-      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
     },
     {
       "slug": "hacker-news-50782943",
@@ -327,114 +147,6 @@
       "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
     },
     {
-      "slug": "hacker-news-50762852",
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "date": "2026-12-04",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de OpenAI slapped with a human rights complaint over its climate pollution, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de OpenAI slapped with a human rights complaint over its climate pollution, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-50762349",
-      "title": "Why cutting junior roles in the age of AI is a false economy",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.weforum.org/stories/artificial-intelligence/ai-impact-on-junior-roles-cutting-entry-level-jobs-false-economy",
-      "date": "2026-12-04",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de Why cutting junior roles in the age of AI is a false economy, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de Why cutting junior roles in the age of AI is a false economy, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-50756661",
-      "title": "This bookseller's loyalties lie with the written word",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.cpr.org/2026/12/02/rare-books-feeding-artificial-inteilligence/",
-      "date": "2026-12-04",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de This bookseller's loyalties lie with the written word, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de This bookseller's loyalties lie with the written word, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-50756441",
-      "title": "Silicon Valley, is this your king?",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "date": "2026-12-04",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de Silicon Valley, is this your king?, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de Silicon Valley, is this your king?, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-50756365",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "date": "2026-12-04",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\", reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\", reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "github-69562331",
-      "title": "ls1intum/Artemis",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/ls1intum/Artemis",
-      "date": "2026-12-04",
-      "readTime": "3 min",
-      "summary": "Artemis - Interactive Learning with Automated Feedback",
-      "body": "Artemis - Interactive Learning with Automated Feedback",
-      "tags": [
-        "github",
-        "open-source",
-        "842-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
       "slug": "hugging-face-applied-artificial-intelligence-eurecat-terramind-v1-sar-tiny-sen1floods11",
       "title": "Applied-Artificial-Intelligence-Eurecat/TerraMind-v1-SAR-Tiny-Sen1Floods11",
       "category": "Modeles",
@@ -448,7 +160,7 @@
       "tags": [
         "hugging-face",
         "image-segmentation",
-        "23-downloads"
+        "31-downloads"
       ],
       "impact": "Utile pour suivre les modeles qui bougent vite dans l ecosysteme open source."
     },
@@ -610,7 +322,7 @@
       "tags": [
         "hugging-face",
         "image-segmentation",
-        "1488-downloads"
+        "1503-downloads"
       ],
       "impact": "Utile pour suivre les modeles qui bougent vite dans l ecosysteme open source."
     },
@@ -628,7 +340,7 @@
       "tags": [
         "hugging-face",
         "image-segmentation",
-        "109-downloads"
+        "115-downloads"
       ],
       "impact": "Utile pour suivre les modeles qui bougent vite dans l ecosysteme open source."
     },
@@ -664,7 +376,7 @@
       "tags": [
         "hugging-face",
         "sentence-similarity",
-        "43-downloads"
+        "44-downloads"
       ],
       "impact": "Utile pour suivre les modeles qui bougent vite dans l ecosysteme open source."
     },
@@ -682,7 +394,7 @@
       "tags": [
         "hugging-face",
         "sentence-similarity",
-        "32-downloads"
+        "38-downloads"
       ],
       "impact": "Utile pour suivre les modeles qui bougent vite dans l ecosysteme open source."
     },
@@ -731,16 +443,16 @@
       "docsUrl": "https://hn.algolia.com/api",
       "ok": true,
       "count": 8,
-      "latencyMs": 325
+      "latencyMs": 831
     },
     {
       "id": "github",
       "name": "GitHub",
       "category": "Open source",
       "docsUrl": "https://docs.github.com/en/rest/search/search",
-      "ok": true,
-      "count": 8,
-      "latencyMs": 435
+      "ok": false,
+      "count": 0,
+      "error": "GitHub returned HTTP 403"
     },
     {
       "id": "hugging-face",
@@ -749,7 +461,7 @@
       "docsUrl": "https://huggingface.co/docs/hub/api",
       "ok": true,
       "count": 8,
-      "latencyMs": 54
+      "latencyMs": 50
     },
     {
       "id": "semantic-scholar",
@@ -767,19 +479,21 @@
       "docsUrl": "https://info.arxiv.org/help/api/user-manual.html",
       "ok": true,
       "count": 8,
-      "latencyMs": 45
+      "latencyMs": 56
     },
     {
       "id": "gdelt",
       "name": "GDELT",
       "category": "Regulation",
       "docsUrl": "https://www.gdeltproject.org/data.html",
-      "ok": true,
-      "count": 8,
-      "latencyMs": 14867
+      "ok": false,
+      "count": 0,
+      "error": "GDELT returned HTTP 429"
     }
   ],
   "errors": [
-    "Semantic Scholar: Semantic Scholar returned HTTP 429"
+    "GitHub: GitHub returned HTTP 403",
+    "Semantic Scholar: Semantic Scholar returned HTTP 429",
+    "GDELT: GDELT returned HTTP 429"
   ]
 }
