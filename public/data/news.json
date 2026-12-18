@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-18T12:45:49.191Z",
+  "generatedAt": "2026-12-18T21:59:10.906Z",
   "sourceMode": "scheduled-static-json",
   "articles": [
+    {
+      "slug": "hacker-news-50957465",
+      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de Developers build an open-source OS that runs AI agents inside an Nvidia GPU, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Developers build an open-source OS that runs AI agents inside an Nvidia GPU, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "hacker-news-50955477",
+      "title": "Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "hacker-news-50955160",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de Major US retailers pull AI chatbot toys after troubling consumer tests, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Major US retailers pull AI chatbot toys after troubling consumer tests, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "hacker-news-50951868",
+      "title": "MLPerf Power: Addressing the Artificial Intelligence Power Wall",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.computer.org/csdl/magazine/mi/2026/05/11551311/2h32dcbQpMI",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de MLPerf Power: Addressing the Artificial Intelligence Power Wall, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de MLPerf Power: Addressing the Artificial Intelligence Power Wall, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
     {
       "slug": "hacker-news-50949241",
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
@@ -21,110 +93,20 @@
       "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
     },
     {
-      "slug": "github-771302083",
-      "title": "OpenHands/OpenHands",
+      "slug": "github-644461337",
+      "title": "vercel/ai",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/OpenHands/OpenHands",
+      "url": "https://github.com/vercel/ai",
       "date": "2026-12-18",
       "readTime": "3 min",
-      "summary": "🙌 OpenHands: AI-Driven Development",
-      "body": "🙌 OpenHands: AI-Driven Development",
+      "summary": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
+      "body": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
       "tags": [
         "github",
         "open-source",
-        "95821-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-138552196",
-      "title": "nautechsystems/nautilus_trader",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/nautechsystems/nautilus_trader",
-      "date": "2026-12-18",
-      "readTime": "3 min",
-      "summary": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
-      "body": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
-      "tags": [
-        "github",
-        "open-source",
-        "32414-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-125381318",
-      "title": "Trusted-AI/adversarial-robustness-toolbox",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox",
-      "date": "2026-12-18",
-      "readTime": "3 min",
-      "summary": "Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, Inference - Red and Blue Teams",
-      "body": "Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, Inference - Red and Blue Teams",
-      "tags": [
-        "github",
-        "open-source",
-        "6359-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-525592995",
-      "title": "invoke-ai/InvokeAI",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/invoke-ai/InvokeAI",
-      "date": "2026-12-18",
-      "readTime": "3 min",
-      "summary": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solut...",
-      "body": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solut...",
-      "tags": [
-        "github",
-        "open-source",
-        "29381-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-241095326",
-      "title": "flwrlabs/flower",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/flwrlabs/flower",
-      "date": "2026-12-18",
-      "readTime": "3 min",
-      "summary": "Flower: A Friendly Federated AI Framework",
-      "body": "Flower: A Friendly Federated AI Framework",
-      "tags": [
-        "github",
-        "open-source",
-        "7247-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-1140843380",
-      "title": "mvanhorn/last30days-skill",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "date": "2026-12-18",
-      "readTime": "3 min",
-      "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "body": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "tags": [
-        "github",
-        "open-source",
-        "85541-stars"
+        "28640-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
@@ -142,9 +124,243 @@
       "tags": [
         "github",
         "open-source",
-        "48346-stars"
+        "48356-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "github-614765452",
+      "title": "Significant-Gravitas/AutoGPT",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "body": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "tags": [
+        "github",
+        "open-source",
+        "188611-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "github-1048065319",
+      "title": "thedotmack/claude-mem",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw...",
+      "body": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw...",
+      "tags": [
+        "github",
+        "open-source",
+        "123343-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "github-1416442720",
+      "title": "microsoft/TokenEconomizer",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "Experience-Driven Black-Box Cost Control for Coding Agents",
+      "body": "Experience-Driven Black-Box Cost Control for Coding Agents",
+      "tags": [
+        "github",
+        "open-source",
+        "9458-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "github-1016255018",
+      "title": "theexperiencecompany/gaia",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/theexperiencecompany/gaia",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "Proactive personal AI assistant you can self-host: inbox triage, calendar scheduling and follow-ups across Gmail, Outlook, Google Calendar, Slack and 30+ apps. Runs workflows on its own; chat from the web, desktop, Wh...",
+      "body": "Proactive personal AI assistant you can self-host: inbox triage, calendar scheduling and follow-ups across Gmail, Outlook, Google Calendar, Slack and 30+ apps. Runs workflows on its own; chat from the web, desktop, Wh...",
+      "tags": [
+        "github",
+        "open-source",
+        "337-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "github-678526156",
+      "title": "marimo-team/marimo",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/marimo-team/marimo",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.",
+      "body": "A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.",
+      "tags": [
+        "github",
+        "open-source",
+        "24012-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "gdelt-https-ria-ru-20260927-gejts-2120563236-html",
+      "title": "Гейтс : договориться о регулировании ИИ будет сложнее , чем об ограничении ЯО",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://ria.ru/20260927/gejts-2120563236.html",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "ria.ru",
+      "body": "ria.ru",
+      "tags": [
+        "gdelt",
+        "media",
+        "ria.ru"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-hani-co-kr-arti-economy-it-1282882-html",
+      "title": "10억불 피해 · 50명 사상 아니면 놔둬라 … 앤트로픽 , 미 AI 규제안 제안",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.hani.co.kr/arti/economy/it/1282882.html",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "hani.co.kr",
+      "body": "hani.co.kr",
+      "tags": [
+        "gdelt",
+        "media",
+        "hani.co.kr"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-hani-co-kr-arti-international-china-1282935-html",
+      "title": "시진핑 AI 인프라 강조한 날 … 중국 , AI 포함 40개 기술 수출통제 추진",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.hani.co.kr/arti/international/china/1282935.html",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "hani.co.kr",
+      "body": "hani.co.kr",
+      "tags": [
+        "gdelt",
+        "media",
+        "hani.co.kr"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-pnp-ru-economics-rossiya-i-kitay-dogovorilis-obmenivatsya-opytom-regulirovaniya-iskusstvennogo-intellekta-html",
+      "title": "Россия и Китай договорились обмениваться опытом регулирования искусственного интеллекта",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.pnp.ru/economics/rossiya-i-kitay-dogovorilis-obmenivatsya-opytom-regulirovaniya-iskusstvennogo-intellekta.html",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "pnp.ru",
+      "body": "pnp.ru",
+      "tags": [
+        "gdelt",
+        "media",
+        "pnp.ru"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-aa-com-tr-tr-bilim-teknoloji-bill-gates-yapay-zeka-duzenlemelerinde-kuresel-uzlasinin-nukleer-gorusmelerden-zor-olacagini-soyledi-4070928",
+      "title": "Bill Gates yapay zeka düzenlemelerinde küresel uzlaşının , nükleer görüşmelerden zor olacağını söyledi",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/bill-gates-yapay-zeka-duzenlemelerinde-kuresel-uzlasinin-nukleer-gorusmelerden-zor-olacagini-soyledi/4070928",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "aa.com.tr",
+      "body": "aa.com.tr",
+      "tags": [
+        "gdelt",
+        "media",
+        "aa.com.tr"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-ria-ru-20260927-tramp-2120591406-html",
+      "title": "Трамп встретится с гендиректором Anthropic , пишет Bloomberg",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://ria.ru/20260927/tramp-2120591406.html",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "ria.ru",
+      "body": "ria.ru",
+      "tags": [
+        "gdelt",
+        "media",
+        "ria.ru"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-politika-rs-scc-clanak-789533-tramp-naredio-promenu-naziva-za-vestacku-inteligenciju",
+      "title": "Трамп наредио промену назива за вештачку интелигенцију",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.politika.rs/scc/clanak/789533/tramp-naredio-promenu-naziva-za-vestacku-inteligenciju",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "politika.rs",
+      "body": "politika.rs",
+      "tags": [
+        "gdelt",
+        "media",
+        "politika.rs"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-haber7-com-teknoloji-haber-3663167-bill-gatesten-dunyaya-yapay-zeka-uyarisi-nukleerden-cok-daha-tehlikeli-bir-cag-basliyor",
+      "title": "Bill Gatesten dünyaya yapay zeka uyarısı : Nükleerden çok daha tehlikeli bir çağ başlıyor",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.haber7.com/teknoloji/haber/3663167-bill-gatesten-dunyaya-yapay-zeka-uyarisi-nukleerden-cok-daha-tehlikeli-bir-cag-basliyor",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "haber7.com",
+      "body": "haber7.com",
+      "tags": [
+        "gdelt",
+        "media",
+        "haber7.com"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
     },
     {
       "slug": "hacker-news-50944732",
@@ -157,24 +373,6 @@
       "readTime": "3 min",
       "summary": "Discussion technique autour de Anthropic launches quick write universal dictation through Claude desktop app, reperee dans la communaute Hacker News.",
       "body": "Discussion technique autour de Anthropic launches quick write universal dictation through Claude desktop app, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-50938118",
-      "title": "MLPerf Power: Addressing the Artificial Intelligence Power Wall",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.computer.org/csdl/magazine/mi/2026/05/11551311/2h32dcbQpMI",
-      "date": "2026-12-17",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de MLPerf Power: Addressing the Artificial Intelligence Power Wall, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de MLPerf Power: Addressing the Artificial Intelligence Power Wall, reperee dans la communaute Hacker News.",
       "tags": [
         "hacker-news",
         "tech",
@@ -199,42 +397,6 @@
         "discussion"
       ],
       "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-50931377",
-      "title": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581",
-      "date": "2026-12-17",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de Hundreds of parliamentary speeches likely written with AI, analysis finds, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de Hundreds of parliamentary speeches likely written with AI, analysis finds, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "github-1119072163",
-      "title": "billy-enrizky/openbrowser-ai",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/billy-enrizky/openbrowser-ai",
-      "date": "2026-12-17",
-      "readTime": "3 min",
-      "summary": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, i...",
-      "body": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, i...",
-      "tags": [
-        "github",
-        "open-source",
-        "455-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
       "slug": "arxiv-http-arxiv-org-abs-2612-29447v1",
@@ -381,58 +543,22 @@
       "impact": "Reference utile pour suivre les avancees de recherche avant leur diffusion produit."
     },
     {
-      "slug": "hacker-news-50927718",
-      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
-      "date": "2026-12-16",
+      "slug": "github-17072697",
+      "title": "genielabs/HomeGenie",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/genielabs/HomeGenie",
+      "date": "2026-12-12",
       "readTime": "3 min",
-      "summary": "Discussion technique autour de Developers build an open-source OS that runs AI agents inside an Nvidia GPU, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de Developers build an open-source OS that runs AI agents inside an Nvidia GPU, reperee dans la communaute Hacker News.",
+      "summary": "HomeGenie: The Programmable Intelligence with 100% Local Agentic AI.",
+      "body": "HomeGenie: The Programmable Intelligence with 100% Local Agentic AI.",
       "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
+        "github",
+        "open-source",
+        "462-stars"
       ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-50918636",
-      "title": "The Deterioration of Mathematics by Artificial Intelligence",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://arxiv.org/abs/2612.20301",
-      "date": "2026-12-16",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de The Deterioration of Mathematics by Artificial Intelligence, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de The Deterioration of Mathematics by Artificial Intelligence, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-50916647",
-      "title": "An urgent message on Artificial intelligence",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://openwisdom.substack.com/p/an-urgent-message-on-artificial-intelligence",
-      "date": "2026-12-16",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de An urgent message on Artificial intelligence, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de An urgent message on Artificial intelligence, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
       "slug": "hugging-face-applied-artificial-intelligence-eurecat-terramind-v1-sar-tiny-sen1floods11",
@@ -587,7 +713,7 @@
       "docsUrl": "https://hn.algolia.com/api",
       "ok": true,
       "count": 8,
-      "latencyMs": 1511
+      "latencyMs": 433
     },
     {
       "id": "github",
@@ -596,7 +722,7 @@
       "docsUrl": "https://docs.github.com/en/rest/search/search",
       "ok": true,
       "count": 8,
-      "latencyMs": 440
+      "latencyMs": 481
     },
     {
       "id": "hugging-face",
@@ -605,7 +731,7 @@
       "docsUrl": "https://huggingface.co/docs/hub/api",
       "ok": true,
       "count": 8,
-      "latencyMs": 59
+      "latencyMs": 164
     },
     {
       "id": "semantic-scholar",
@@ -623,20 +749,19 @@
       "docsUrl": "https://info.arxiv.org/help/api/user-manual.html",
       "ok": true,
       "count": 8,
-      "latencyMs": 54
+      "latencyMs": 257
     },
     {
       "id": "gdelt",
       "name": "GDELT",
       "category": "Regulation",
       "docsUrl": "https://www.gdeltproject.org/data.html",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 8,
+      "latencyMs": 13180
     }
   ],
   "errors": [
-    "Semantic Scholar: Semantic Scholar returned HTTP 429",
-    "GDELT: fetch failed"
+    "Semantic Scholar: Semantic Scholar returned HTTP 429"
   ]
 }
