@@ -1,78 +1,276 @@
 {
-  "generatedAt": "2026-12-22T14:00:58.316Z",
+  "generatedAt": "2026-12-22T23:07:26.539Z",
   "sourceMode": "scheduled-static-json",
   "articles": [
     {
-      "slug": "github-600596928",
-      "title": "LibreChat-AI/LibreChat",
+      "slug": "hacker-news-51011383",
+      "title": "Deloitte's 'Wizard of Oz' Playbook to Deploy AI in Tennessee Medicaid",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de Deloitte's 'Wizard of Oz' Playbook to Deploy AI in Tennessee Medicaid, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Deloitte's 'Wizard of Oz' Playbook to Deploy AI in Tennessee Medicaid, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "github-912559512",
+      "title": "simstudioai/sim",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "url": "https://github.com/simstudioai/sim",
       "date": "2026-12-22",
       "readTime": "3 min",
-      "summary": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Sc...",
-      "body": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Sc...",
+      "summary": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
+      "body": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
       "tags": [
         "github",
         "open-source",
-        "48471-stars"
+        "30341-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
-      "slug": "github-1048065319",
-      "title": "thedotmack/claude-mem",
+      "slug": "github-69562331",
+      "title": "ls1intum/Artemis",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/thedotmack/claude-mem",
+      "url": "https://github.com/ls1intum/Artemis",
       "date": "2026-12-22",
       "readTime": "3 min",
-      "summary": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw...",
-      "body": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw...",
+      "summary": "Artemis - Interactive Learning with Automated Feedback",
+      "body": "Artemis - Interactive Learning with Automated Feedback",
       "tags": [
         "github",
         "open-source",
-        "123813-stars"
+        "848-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
-      "slug": "github-1056950791",
-      "title": "JSONbored/awesome-claude",
+      "slug": "github-1006104934",
+      "title": "CodeWithCJ/SparkyFitness",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/JSONbored/awesome-claude",
+      "url": "https://github.com/CodeWithCJ/SparkyFitness",
       "date": "2026-12-22",
       "readTime": "3 min",
-      "summary": "HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP...",
-      "body": "HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP...",
+      "summary": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.",
+      "body": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.",
       "tags": [
         "github",
         "open-source",
-        "311-stars"
+        "7550-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
-      "slug": "github-169975410",
-      "title": "leon-ai/leon",
+      "slug": "github-197261780",
+      "title": "bee-san/Ciphey",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/leon-ai/leon",
+      "url": "https://github.com/bee-san/Ciphey",
       "date": "2026-12-22",
       "readTime": "3 min",
-      "summary": "🧠 Leon is your open-source personal assistant.",
-      "body": "🧠 Leon is your open-source personal assistant.",
+      "summary": "⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡",
+      "body": "⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡",
       "tags": [
         "github",
         "open-source",
-        "17797-stars"
+        "21855-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "github-394089041",
+      "title": "spiceai/spiceai",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/spiceai/spiceai",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents.",
+      "body": "Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents.",
+      "tags": [
+        "github",
+        "open-source",
+        "3148-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "github-834466950",
+      "title": "AleksNeStu/ai-real-estate-assistant",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/AleksNeStu/ai-real-estate-assistant",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "Open-source AI property search: ask in a sentence, see the matches on a map next to official sale prices. RAG + vector search, 19 LLM providers, FastAPI + Next.js, self-hosted with Docker. Live demo inside.",
+      "body": "Open-source AI property search: ask in a sentence, see the matches on a map next to official sale prices. RAG + vector search, 19 LLM providers, FastAPI + Next.js, self-hosted with Docker. Live demo inside.",
+      "tags": [
+        "github",
+        "open-source",
+        "335-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "gdelt-https-www-hani-co-kr-arti-economy-it-1282882-html",
+      "title": "10억불 피해 · 50명 사상 아니면 놔둬라 … 앤트로픽 , 미 AI 규제안 제안",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.hani.co.kr/arti/economy/it/1282882.html",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "hani.co.kr",
+      "body": "hani.co.kr",
+      "tags": [
+        "gdelt",
+        "media",
+        "hani.co.kr"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-hani-co-kr-arti-international-china-1282935-html",
+      "title": "시진핑 AI 인프라 강조한 날 … 중국 , AI 포함 40개 기술 수출통제 추진",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.hani.co.kr/arti/international/china/1282935.html",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "hani.co.kr",
+      "body": "hani.co.kr",
+      "tags": [
+        "gdelt",
+        "media",
+        "hani.co.kr"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-pnp-ru-economics-rossiya-i-kitay-dogovorilis-obmenivatsya-opytom-regulirovaniya-iskusstvennogo-intellekta-html",
+      "title": "Россия и Китай договорились обмениваться опытом регулирования искусственного интеллекта",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.pnp.ru/economics/rossiya-i-kitay-dogovorilis-obmenivatsya-opytom-regulirovaniya-iskusstvennogo-intellekta.html",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "pnp.ru",
+      "body": "pnp.ru",
+      "tags": [
+        "gdelt",
+        "media",
+        "pnp.ru"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-politika-rs-scc-clanak-789533-tramp-naredio-promenu-naziva-za-vestacku-inteligenciju",
+      "title": "Трамп наредио промену назива за вештачку интелигенцију",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.politika.rs/scc/clanak/789533/tramp-naredio-promenu-naziva-za-vestacku-inteligenciju",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "politika.rs",
+      "body": "politika.rs",
+      "tags": [
+        "gdelt",
+        "media",
+        "politika.rs"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-sb-by-articles-nado-rasstavit-tochki-nad-ii-html",
+      "title": "Компетентно о нарастании рисков использования ИИ и необходимости его законодательного регулирования",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.sb.by/articles/nado-rasstavit-tochki-nad-ii.html",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "sb.by",
+      "body": "sb.by",
+      "tags": [
+        "gdelt",
+        "media",
+        "sb.by"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-it-blastingnews-com-tecnologia-2026-09-bill-gates-gli-usa-prendano-la-guida-sulla-regolamentazione-dellia-serve-una-legge-004154023-html",
+      "title": "Bill Gates : Gli united states prendano la guida sulla regolamentazione dellIA , serve una legge",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://it.blastingnews.com/tecnologia/2026/09/bill-gates-gli-usa-prendano-la-guida-sulla-regolamentazione-dellia-serve-una-legge-004154023.html",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "it.blastingnews.com",
+      "body": "it.blastingnews.com",
+      "tags": [
+        "gdelt",
+        "media",
+        "it.blastingnews.com"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-aa-com-tr-tr-dunya-bmden-askeri-yapay-zekanin-duzenlenmesi-icin-baglayici-anlasma-yapilmasi-cagrisi-4095063",
+      "title": "BMden askeri yapay zekanın düzenlenmesi için bağlayıcı anlaşma yapılması çağrısı",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.aa.com.tr/tr/dunya/bmden-askeri-yapay-zekanin-duzenlenmesi-icin-baglayici-anlasma-yapilmasi-cagrisi/4095063",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "aa.com.tr",
+      "body": "aa.com.tr",
+      "tags": [
+        "gdelt",
+        "media",
+        "aa.com.tr"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-ria-ru-20261021-ii-2125817338-html",
+      "title": "Краснов рассказал о принципах внедрения ИИ в работу судов в России и Китае",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://ria.ru/20261021/ii-2125817338.html",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "ria.ru",
+      "body": "ria.ru",
+      "tags": [
+        "gdelt",
+        "media",
+        "ria.ru"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
     },
     {
       "slug": "hacker-news-50999170",
@@ -199,60 +397,6 @@
         "discussion"
       ],
       "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-50991504",
-      "title": "Kaiser nurses set to strike across California over union's AI concerns",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://calmatters.org/newsletter/kaiser-nurses-strike-artificial-intelligence/",
-      "date": "2026-12-21",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de Kaiser nurses set to strike across California over union's AI concerns, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de Kaiser nurses set to strike across California over union's AI concerns, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "github-1079345325",
-      "title": "CaviraOSS/LongMemory",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/CaviraOSS/LongMemory",
-      "date": "2026-12-21",
-      "readTime": "3 min",
-      "summary": "Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.",
-      "body": "Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.",
-      "tags": [
-        "github",
-        "open-source",
-        "4652-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-159916548",
-      "title": "awesome-mlss/awesome-mlss",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/awesome-mlss/awesome-mlss",
-      "date": "2026-12-21",
-      "readTime": "3 min",
-      "summary": "🤖 Machine Learning Summer School Guide",
-      "body": "🤖 Machine Learning Summer School Guide",
-      "tags": [
-        "github",
-        "open-source",
-        "3039-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
       "slug": "arxiv-http-arxiv-org-abs-2612-35528v1",
@@ -399,38 +543,38 @@
       "impact": "Reference utile pour suivre les avancees de recherche avant leur diffusion produit."
     },
     {
-      "slug": "github-69562331",
-      "title": "ls1intum/Artemis",
+      "slug": "github-121298808",
+      "title": "aimacode/aima-exercises",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/ls1intum/Artemis",
-      "date": "2026-12-19",
+      "url": "https://github.com/aimacode/aima-exercises",
+      "date": "2026-12-18",
       "readTime": "3 min",
-      "summary": "Artemis - Interactive Learning with Automated Feedback",
-      "body": "Artemis - Interactive Learning with Automated Feedback",
+      "summary": "Exercises of Russell and Norvig's \"Artificial Intelligence: A Modern Approach\"",
+      "body": "Exercises of Russell and Norvig's \"Artificial Intelligence: A Modern Approach\"",
       "tags": [
         "github",
         "open-source",
-        "847-stars"
+        "1113-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
-      "slug": "github-1191114524",
-      "title": "daniel3303/Equibles",
+      "slug": "github-200471228",
+      "title": "curiosity-ai/catalyst",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/daniel3303/Equibles",
-      "date": "2026-12-18",
+      "url": "https://github.com/curiosity-ai/catalyst",
+      "date": "2026-12-13",
       "readTime": "3 min",
-      "summary": "Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL financials, 13F holdings, insider & congressional trades, short interest, FRED, CFTC/CBOE and daily prices across 64 MCP tools. Equi...",
-      "body": "Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL financials, 13F holdings, insider & congressional trades, short interest, FRED, CFTC/CBOE and daily prices across 64 MCP tools. Equi...",
+      "summary": "🚀 Catalyst is a C# Natural Language Processing library built for speed. Inspired by spaCy's design, it brings pre-trained models, out-of-the box support for training word and document embeddings, and flexible entity...",
+      "body": "🚀 Catalyst is a C# Natural Language Processing library built for speed. Inspired by spaCy's design, it brings pre-trained models, out-of-the box support for training word and document embeddings, and flexible entity...",
       "tags": [
         "github",
         "open-source",
-        "259-stars"
+        "864-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
@@ -587,7 +731,7 @@
       "docsUrl": "https://hn.algolia.com/api",
       "ok": true,
       "count": 8,
-      "latencyMs": 8617
+      "latencyMs": 778
     },
     {
       "id": "github",
@@ -596,7 +740,7 @@
       "docsUrl": "https://docs.github.com/en/rest/search/search",
       "ok": true,
       "count": 8,
-      "latencyMs": 466
+      "latencyMs": 444
     },
     {
       "id": "hugging-face",
@@ -605,7 +749,7 @@
       "docsUrl": "https://huggingface.co/docs/hub/api",
       "ok": true,
       "count": 8,
-      "latencyMs": 122
+      "latencyMs": 164
     },
     {
       "id": "semantic-scholar",
@@ -623,20 +767,19 @@
       "docsUrl": "https://info.arxiv.org/help/api/user-manual.html",
       "ok": true,
       "count": 8,
-      "latencyMs": 154
+      "latencyMs": 140
     },
     {
       "id": "gdelt",
       "name": "GDELT",
       "category": "Regulation",
       "docsUrl": "https://www.gdeltproject.org/data.html",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 8,
+      "latencyMs": 15806
     }
   ],
   "errors": [
-    "Semantic Scholar: Semantic Scholar returned HTTP 429",
-    "GDELT: fetch failed"
+    "Semantic Scholar: Semantic Scholar returned HTTP 429"
   ]
 }
