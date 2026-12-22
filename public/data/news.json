@@ -1,7 +1,331 @@
 {
-  "generatedAt": "2026-12-21T15:22:06.023Z",
+  "generatedAt": "2026-12-22T00:36:02.750Z",
   "sourceMode": "scheduled-static-json",
   "articles": [
+    {
+      "slug": "github-600596928",
+      "title": "LibreChat-AI/LibreChat",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Sc...",
+      "body": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Sc...",
+      "tags": [
+        "github",
+        "open-source",
+        "48440-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "github-1048065319",
+      "title": "thedotmack/claude-mem",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw...",
+      "body": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw...",
+      "tags": [
+        "github",
+        "open-source",
+        "123735-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "github-771302083",
+      "title": "OpenHands/OpenHands",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "🙌 OpenHands: AI-Driven Development",
+      "body": "🙌 OpenHands: AI-Driven Development",
+      "tags": [
+        "github",
+        "open-source",
+        "96044-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "gdelt-https-www-hani-co-kr-arti-economy-it-1282882-html",
+      "title": "10억불 피해 · 50명 사상 아니면 놔둬라 … 앤트로픽 , 미 AI 규제안 제안",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.hani.co.kr/arti/economy/it/1282882.html",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "hani.co.kr",
+      "body": "hani.co.kr",
+      "tags": [
+        "gdelt",
+        "media",
+        "hani.co.kr"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-hani-co-kr-arti-international-china-1282935-html",
+      "title": "시진핑 AI 인프라 강조한 날 … 중국 , AI 포함 40개 기술 수출통제 추진",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.hani.co.kr/arti/international/china/1282935.html",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "hani.co.kr",
+      "body": "hani.co.kr",
+      "tags": [
+        "gdelt",
+        "media",
+        "hani.co.kr"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-pnp-ru-economics-rossiya-i-kitay-dogovorilis-obmenivatsya-opytom-regulirovaniya-iskusstvennogo-intellekta-html",
+      "title": "Россия и Китай договорились обмениваться опытом регулирования искусственного интеллекта",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.pnp.ru/economics/rossiya-i-kitay-dogovorilis-obmenivatsya-opytom-regulirovaniya-iskusstvennogo-intellekta.html",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "pnp.ru",
+      "body": "pnp.ru",
+      "tags": [
+        "gdelt",
+        "media",
+        "pnp.ru"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-politika-rs-scc-clanak-789533-tramp-naredio-promenu-naziva-za-vestacku-inteligenciju",
+      "title": "Трамп наредио промену назива за вештачку интелигенцију",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.politika.rs/scc/clanak/789533/tramp-naredio-promenu-naziva-za-vestacku-inteligenciju",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "politika.rs",
+      "body": "politika.rs",
+      "tags": [
+        "gdelt",
+        "media",
+        "politika.rs"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-sb-by-articles-nado-rasstavit-tochki-nad-ii-html",
+      "title": "Компетентно о нарастании рисков использования ИИ и необходимости его законодательного регулирования",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.sb.by/articles/nado-rasstavit-tochki-nad-ii.html",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "sb.by",
+      "body": "sb.by",
+      "tags": [
+        "gdelt",
+        "media",
+        "sb.by"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-it-blastingnews-com-tecnologia-2026-09-bill-gates-gli-usa-prendano-la-guida-sulla-regolamentazione-dellia-serve-una-legge-004154023-html",
+      "title": "Bill Gates : Gli united states prendano la guida sulla regolamentazione dellIA , serve una legge",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://it.blastingnews.com/tecnologia/2026/09/bill-gates-gli-usa-prendano-la-guida-sulla-regolamentazione-dellia-serve-una-legge-004154023.html",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "it.blastingnews.com",
+      "body": "it.blastingnews.com",
+      "tags": [
+        "gdelt",
+        "media",
+        "it.blastingnews.com"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-www-aa-com-tr-tr-dunya-bmden-askeri-yapay-zekanin-duzenlenmesi-icin-baglayici-anlasma-yapilmasi-cagrisi-4095063",
+      "title": "BMden askeri yapay zekanın düzenlenmesi için bağlayıcı anlaşma yapılması çağrısı",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://www.aa.com.tr/tr/dunya/bmden-askeri-yapay-zekanin-duzenlenmesi-icin-baglayici-anlasma-yapilmasi-cagrisi/4095063",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "aa.com.tr",
+      "body": "aa.com.tr",
+      "tags": [
+        "gdelt",
+        "media",
+        "aa.com.tr"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "gdelt-https-ria-ru-20261021-ii-2125817338-html",
+      "title": "Краснов рассказал о принципах внедрения ИИ в работу судов в России и Китае",
+      "category": "Regulation",
+      "source": "GDELT",
+      "sourceUrl": "https://www.gdeltproject.org/data.html",
+      "url": "https://ria.ru/20261021/ii-2125817338.html",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "ria.ru",
+      "body": "ria.ru",
+      "tags": [
+        "gdelt",
+        "media",
+        "ria.ru"
+      ],
+      "impact": "Aide a suivre les signaux media et politiques autour de la regulation IA."
+    },
+    {
+      "slug": "hacker-news-50999170",
+      "title": "All Opus 5.6 Effort Levels Are on the Pareto Frontier on Artifical Analysis",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://artificialanalysis.ai/#intelligence-efficiency-tabs",
+      "date": "2026-12-21",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de All Opus 5.6 Effort Levels Are on the Pareto Frontier on Artifical Analysis, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de All Opus 5.6 Effort Levels Are on the Pareto Frontier on Artifical Analysis, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "hacker-news-50998128",
+      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+      "date": "2026-12-21",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "hacker-news-50997229",
+      "title": "How Can A.I. Be Moving So Fast and Changing So Little?",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+      "date": "2026-12-21",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de How Can A.I. Be Moving So Fast and Changing So Little?, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de How Can A.I. Be Moving So Fast and Changing So Little?, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "hacker-news-50996510",
+      "title": "Indie dev quits game development after $11 ChatGPT clone copies work",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
+      "date": "2026-12-21",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de Indie dev quits game development after $11 ChatGPT clone copies work, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Indie dev quits game development after $11 ChatGPT clone copies work, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "hacker-news-50995188",
+      "title": "The Verge seemingly leaks Opus and Sonnet 5.6",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "date": "2026-12-21",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de The Verge seemingly leaks Opus and Sonnet 5.6, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de The Verge seemingly leaks Opus and Sonnet 5.6, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "hacker-news-50993732",
+      "title": "'An Insane Gamble': Google Researcher Quits, Citing Danger of A.I. Race",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
+      "date": "2026-12-21",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de 'An Insane Gamble': Google Researcher Quits, Citing Danger of A.I. Race, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de 'An Insane Gamble': Google Researcher Quits, Citing Danger of A.I. Race, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "hacker-news-50992234",
+      "title": "New LLM cuts energy use 96% and uses only 2.5 watts to produce 100 words/second",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+      "date": "2026-12-21",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de New LLM cuts energy use 96% and uses only 2.5 watts to produce 100 words/second, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de New LLM cuts energy use 96% and uses only 2.5 watts to produce 100 words/second, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
     {
       "slug": "hacker-news-50991504",
       "title": "Kaiser nurses set to strike across California over union's AI concerns",
@@ -21,254 +345,74 @@
       "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
     },
     {
-      "slug": "hacker-news-50991354",
-      "title": "The Psychological Operation of Sentient Artificial Intelligence",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/",
-      "date": "2026-12-21",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de The Psychological Operation of Sentient Artificial Intelligence, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de The Psychological Operation of Sentient Artificial Intelligence, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-50990484",
-      "title": "When we look at AI, all we see is ourselves",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "date": "2026-12-21",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de When we look at AI, all we see is ourselves, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de When we look at AI, all we see is ourselves, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-50990203",
-      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-      "date": "2026-12-21",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de Meta allegedly seeded 82 TB of pirated books via Anna's Archive, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de Meta allegedly seeded 82 TB of pirated books via Anna's Archive, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-50988911",
-      "title": "OpenAI: An experimental AI model unexpectedly trained a 'daughter', wrote poetry",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "date": "2026-12-21",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de OpenAI: An experimental AI model unexpectedly trained a 'daughter', wrote poetry, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de OpenAI: An experimental AI model unexpectedly trained a 'daughter', wrote poetry, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-50988027",
-      "title": "How Can A.I. Be Moving So Fast and Changing So Little?",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
-      "date": "2026-12-21",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de How Can A.I. Be Moving So Fast and Changing So Little?, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de How Can A.I. Be Moving So Fast and Changing So Little?, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-50986385",
-      "title": "After a Few Drinks, Anthropic Emps Start Talking About Overthrowing Government",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://futurism.com/artificial-intelligence/mit-professor-anthropic-overthrowing-government",
-      "date": "2026-12-21",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de After a Few Drinks, Anthropic Emps Start Talking About Overthrowing Government, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de After a Few Drinks, Anthropic Emps Start Talking About Overthrowing Government, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "github-169975410",
-      "title": "leon-ai/leon",
+      "slug": "github-622424201",
+      "title": "ikaijua/Awesome-AITools",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/leon-ai/leon",
+      "url": "https://github.com/ikaijua/Awesome-AITools",
       "date": "2026-12-21",
       "readTime": "3 min",
-      "summary": "🧠 Leon is your open-source personal assistant.",
-      "body": "🧠 Leon is your open-source personal assistant.",
+      "summary": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
+      "body": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
       "tags": [
         "github",
         "open-source",
-        "17793-stars"
+        "6456-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
-      "slug": "github-619143361",
-      "title": "elevenlabs/elevenlabs-python",
+      "slug": "github-705433049",
+      "title": "xlang-ai/OSWorld",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/elevenlabs/elevenlabs-python",
+      "url": "https://github.com/xlang-ai/OSWorld",
       "date": "2026-12-21",
       "readTime": "3 min",
-      "summary": "The official Python SDK for the ElevenLabs API.",
-      "body": "The official Python SDK for the ElevenLabs API.",
+      "summary": "[NeurIPS 2024] OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+      "body": "[NeurIPS 2024] OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
       "tags": [
         "github",
         "open-source",
-        "3224-stars"
+        "3324-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
-      "slug": "github-1048065319",
-      "title": "thedotmack/claude-mem",
+      "slug": "github-394089041",
+      "title": "spiceai/spiceai",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/thedotmack/claude-mem",
-      "date": "2026-12-21",
-      "readTime": "3 min",
-      "summary": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw...",
-      "body": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw...",
-      "tags": [
-        "github",
-        "open-source",
-        "123694-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-614765452",
-      "title": "Significant-Gravitas/AutoGPT",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "date": "2026-12-21",
-      "readTime": "3 min",
-      "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "body": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "tags": [
-        "github",
-        "open-source",
-        "188662-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-771302083",
-      "title": "OpenHands/OpenHands",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/OpenHands/OpenHands",
-      "date": "2026-12-21",
-      "readTime": "3 min",
-      "summary": "🙌 OpenHands: AI-Driven Development",
-      "body": "🙌 OpenHands: AI-Driven Development",
-      "tags": [
-        "github",
-        "open-source",
-        "96006-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-961156308",
-      "title": "diivi/aseprite-mcp",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/diivi/aseprite-mcp",
-      "date": "2026-12-21",
-      "readTime": "3 min",
-      "summary": "MCP server for interacting with the Aseprite API",
-      "body": "MCP server for interacting with the Aseprite API",
-      "tags": [
-        "github",
-        "open-source",
-        "1241-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "hacker-news-50982781",
-      "title": "FAA Officials Privately Push for A.I. To Take over Some Air Traffic Duties",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "url": "https://github.com/spiceai/spiceai",
       "date": "2026-12-20",
       "readTime": "3 min",
-      "summary": "Discussion technique autour de FAA Officials Privately Push for A.I. To Take over Some Air Traffic Duties, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de FAA Officials Privately Push for A.I. To Take over Some Air Traffic Duties, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "github-69562331",
-      "title": "ls1intum/Artemis",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/ls1intum/Artemis",
-      "date": "2026-12-19",
-      "readTime": "3 min",
-      "summary": "Artemis - Interactive Learning with Automated Feedback",
-      "body": "Artemis - Interactive Learning with Automated Feedback",
+      "summary": "Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents.",
+      "body": "Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents.",
       "tags": [
         "github",
         "open-source",
-        "847-stars"
+        "3152-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "github-53976910",
+      "title": "apache/texera",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/apache/texera",
+      "date": "2026-12-18",
+      "readTime": "3 min",
+      "summary": "Human-AI Collaborative Data Science Using Visual Workflows",
+      "body": "Human-AI Collaborative Data Science Using Visual Workflows",
+      "tags": [
+        "github",
+        "open-source",
+        "345-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
@@ -417,24 +561,6 @@
       "impact": "Reference utile pour suivre les avancees de recherche avant leur diffusion produit."
     },
     {
-      "slug": "github-1136941035",
-      "title": "SyntheticAutonomicMind/CLIO",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/SyntheticAutonomicMind/CLIO",
-      "date": "2026-12-08",
-      "readTime": "3 min",
-      "summary": "A pure-Perl terminal based AI coding agent.",
-      "body": "A pure-Perl terminal based AI coding agent.",
-      "tags": [
-        "github",
-        "open-source",
-        "235-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
       "slug": "hugging-face-applied-artificial-intelligence-eurecat-terramind-v1-sar-tiny-sen1floods11",
       "title": "Applied-Artificial-Intelligence-Eurecat/TerraMind-v1-SAR-Tiny-Sen1Floods11",
       "category": "Modeles",
@@ -561,6 +687,24 @@
       "impact": "Utile pour suivre les modeles qui bougent vite dans l ecosysteme open source."
     },
     {
+      "slug": "github-869541339",
+      "title": "lucidrains/nGPT-pytorch",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/lucidrains/nGPT-pytorch",
+      "date": "2026-10-28",
+      "readTime": "3 min",
+      "summary": "Quick implementation of nGPT, learning entirely on the hypersphere, from NvidiaAI",
+      "body": "Quick implementation of nGPT, learning entirely on the hypersphere, from NvidiaAI",
+      "tags": [
+        "github",
+        "open-source",
+        "299-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
       "slug": "hugging-face-artificial-intelligence-files-artificial-intelligence-files",
       "title": "Artificial-Intelligence-Files/artificial-intelligence-files",
       "category": "Modeles",
@@ -587,7 +731,7 @@
       "docsUrl": "https://hn.algolia.com/api",
       "ok": true,
       "count": 8,
-      "latencyMs": 287
+      "latencyMs": 553
     },
     {
       "id": "github",
@@ -596,7 +740,7 @@
       "docsUrl": "https://docs.github.com/en/rest/search/search",
       "ok": true,
       "count": 8,
-      "latencyMs": 359
+      "latencyMs": 508
     },
     {
       "id": "hugging-face",
@@ -605,7 +749,7 @@
       "docsUrl": "https://huggingface.co/docs/hub/api",
       "ok": true,
       "count": 8,
-      "latencyMs": 99
+      "latencyMs": 238
     },
     {
       "id": "semantic-scholar",
@@ -623,20 +767,19 @@
       "docsUrl": "https://info.arxiv.org/help/api/user-manual.html",
       "ok": true,
       "count": 8,
-      "latencyMs": 94
+      "latencyMs": 232
     },
     {
       "id": "gdelt",
       "name": "GDELT",
       "category": "Regulation",
       "docsUrl": "https://www.gdeltproject.org/data.html",
-      "ok": false,
-      "count": 0,
-      "error": "GDELT returned HTTP 429"
+      "ok": true,
+      "count": 8,
+      "latencyMs": 20893
     }
   ],
   "errors": [
-    "Semantic Scholar: Semantic Scholar returned HTTP 429",
-    "GDELT: GDELT returned HTTP 429"
+    "Semantic Scholar: Semantic Scholar returned HTTP 429"
   ]
 }
