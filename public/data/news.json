@@ -1,7 +1,61 @@
 {
-  "generatedAt": "2026-12-26T05:53:59.474Z",
+  "generatedAt": "2026-12-26T13:03:09.660Z",
   "sourceMode": "scheduled-static-json",
   "articles": [
+    {
+      "slug": "hacker-news-51060070",
+      "title": "Streamer clones unreleased indie game with Claude in 20 minutes",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
+      "date": "2026-12-26",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de Streamer clones unreleased indie game with Claude in 20 minutes, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Streamer clones unreleased indie game with Claude in 20 minutes, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "hacker-news-51059288",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "date": "2026-12-26",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de OpenAI resumes testing model that wrote poetry and held a wedding, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de OpenAI resumes testing model that wrote poetry and held a wedding, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "hacker-news-51058382",
+      "title": "Friend's AI pendant is now $999 per month",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "date": "2026-12-26",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de Friend's AI pendant is now $999 per month, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Friend's AI pendant is now $999 per month, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
     {
       "slug": "hacker-news-51056597",
       "title": "Iran vows to destroy US AI infrastructure if war resumes",
@@ -57,92 +111,92 @@
       "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
     },
     {
-      "slug": "github-1048065319",
-      "title": "thedotmack/claude-mem",
+      "slug": "github-965069667",
+      "title": "cool-japan/scirs",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/thedotmack/claude-mem",
+      "url": "https://github.com/cool-japan/scirs",
       "date": "2026-12-26",
       "readTime": "3 min",
-      "summary": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw...",
-      "body": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw...",
+      "summary": "SciRS2 - Scientific Computing and AI in Rust., providing SciPy-compatible APIs while leveraging Rust's performance, safety, and concurrency features. Unlike traditional scientific libraries",
+      "body": "SciRS2 - Scientific Computing and AI in Rust., providing SciPy-compatible APIs while leveraging Rust's performance, safety, and concurrency features. Unlike traditional scientific libraries",
       "tags": [
         "github",
         "open-source",
-        "124168-stars"
+        "320-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
-      "slug": "github-688164459",
-      "title": "harvard-edge/cs249r_book",
+      "slug": "github-1144155526",
+      "title": "ownpilot/OwnPilot",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/harvard-edge/cs249r_book",
+      "url": "https://github.com/ownpilot/OwnPilot",
       "date": "2026-12-26",
       "readTime": "3 min",
-      "summary": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
-      "body": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
+      "summary": "Privacy-first personal AI assistant platform with autonomous agents, tool orchestration, and multi-provider support.",
+      "body": "Privacy-first personal AI assistant platform with autonomous agents, tool orchestration, and multi-provider support.",
       "tags": [
         "github",
         "open-source",
-        "30615-stars"
+        "443-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
-      "slug": "github-1016255018",
-      "title": "theexperiencecompany/gaia",
+      "slug": "github-600596928",
+      "title": "LibreChat-AI/LibreChat",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/theexperiencecompany/gaia",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
       "date": "2026-12-26",
       "readTime": "3 min",
-      "summary": "Open-source, proactive, personal assistant for daily work and life",
-      "body": "Open-source, proactive, personal assistant for daily work and life",
+      "summary": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Sc...",
+      "body": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Sc...",
       "tags": [
         "github",
         "open-source",
-        "341-stars"
+        "48612-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
-      "slug": "github-614765452",
-      "title": "Significant-Gravitas/AutoGPT",
+      "slug": "github-145693916",
+      "title": "kornia/kornia",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/kornia/kornia",
       "date": "2026-12-26",
       "readTime": "3 min",
-      "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "body": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "summary": "🐍 Geometric Computer Vision Library for Spatial AI",
+      "body": "🐍 Geometric Computer Vision Library for Spatial AI",
       "tags": [
         "github",
         "open-source",
-        "188730-stars"
+        "12577-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
-      "slug": "github-629789089",
-      "title": "opengeos/segment-geospatial",
+      "slug": "github-771302083",
+      "title": "OpenHands/OpenHands",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/opengeos/segment-geospatial",
+      "url": "https://github.com/OpenHands/OpenHands",
       "date": "2026-12-26",
       "readTime": "3 min",
-      "summary": "A Python package for segmenting geospatial data with the Segment Anything Model (SAM)",
-      "body": "A Python package for segmenting geospatial data with the Segment Anything Model (SAM)",
+      "summary": "🙌 OpenHands: AI-Driven Development",
+      "body": "🙌 OpenHands: AI-Driven Development",
       "tags": [
         "github",
         "open-source",
-        "4257-stars"
+        "96414-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
@@ -165,74 +219,38 @@
       "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
     },
     {
-      "slug": "hacker-news-51041719",
-      "title": "Jensen Huang Was Pounding \"Large Glasses\" of Whiskey Onstage Just Before Scandal",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://futurism.com/artificial-intelligence/jensen-huang-whiskey-scandal",
-      "date": "2026-12-24",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de Jensen Huang Was Pounding \"Large Glasses\" of Whiskey Onstage Just Before Scandal, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de Jensen Huang Was Pounding \"Large Glasses\" of Whiskey Onstage Just Before Scandal, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-51035125",
-      "title": "Claude is refusing to do a ton of math now",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "date": "2026-12-24",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de Claude is refusing to do a ton of math now, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de Claude is refusing to do a ton of math now, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "github-1411256322",
-      "title": "iammrduncan/thermite",
+      "slug": "github-394089041",
+      "title": "spiceai/spiceai",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/iammrduncan/thermite",
-      "date": "2026-12-24",
+      "url": "https://github.com/spiceai/spiceai",
+      "date": "2026-12-25",
       "readTime": "3 min",
-      "summary": "Auto researching harness that burns through everything.",
-      "body": "Auto researching harness that burns through everything.",
+      "summary": "Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents.",
+      "body": "Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents.",
       "tags": [
         "github",
         "open-source",
-        "122-stars"
+        "3150-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
-      "slug": "github-841370602",
-      "title": "potpie-ai/potpie",
+      "slug": "github-125381318",
+      "title": "Trusted-AI/adversarial-robustness-toolbox",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/potpie-ai/potpie",
+      "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox",
       "date": "2026-12-24",
       "readTime": "3 min",
-      "summary": "Context Graph for AI Native SDLC",
-      "body": "Context Graph for AI Native SDLC",
+      "summary": "Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, Inference - Red and Blue Teams",
+      "body": "Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, Inference - Red and Blue Teams",
       "tags": [
         "github",
         "open-source",
-        "5822-stars"
+        "6366-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
@@ -381,6 +399,24 @@
       "impact": "Reference utile pour suivre les avancees de recherche avant leur diffusion produit."
     },
     {
+      "slug": "github-1375922101",
+      "title": "wh000wh000/awesome-jev-live",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/wh000wh000/awesome-jev-live",
+      "date": "2026-12-22",
+      "readTime": "3 min",
+      "summary": "Awesome Jev — evidence-graded index of TypeSafe System One: SDKs, MCP tools, agents, apps and open models. 20 languages, rebuilt every 2 hours.",
+      "body": "Awesome Jev — evidence-graded index of TypeSafe System One: SDKs, MCP tools, agents, apps and open models. 20 languages, rebuilt every 2 hours.",
+      "tags": [
+        "github",
+        "open-source",
+        "347-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
       "slug": "hugging-face-applied-artificial-intelligence-eurecat-terramind-v1-sar-tiny-sen1floods11",
       "title": "Applied-Artificial-Intelligence-Eurecat/TerraMind-v1-SAR-Tiny-Sen1Floods11",
       "category": "Modeles",
@@ -394,7 +430,7 @@
       "tags": [
         "hugging-face",
         "image-segmentation",
-        "154-downloads"
+        "158-downloads"
       ],
       "impact": "Utile pour suivre les modeles qui bougent vite dans l ecosysteme open source."
     },
@@ -433,24 +469,6 @@
         "150-downloads"
       ],
       "impact": "Utile pour suivre les modeles qui bougent vite dans l ecosysteme open source."
-    },
-    {
-      "slug": "github-271677766",
-      "title": "alkalescent/hyperdrive",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/alkalescent/hyperdrive",
-      "date": "2026-12-01",
-      "readTime": "3 min",
-      "summary": "algorithmic trading using machine learning (AI / ML)",
-      "body": "algorithmic trading using machine learning (AI / ML)",
-      "tags": [
-        "github",
-        "open-source",
-        "161-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
       "slug": "hugging-face-aliai1225-udemy-artificialintelligencemasterclass",
@@ -502,7 +520,7 @@
       "tags": [
         "hugging-face",
         "sentence-similarity",
-        "34-downloads"
+        "32-downloads"
       ],
       "impact": "Utile pour suivre les modeles qui bougent vite dans l ecosysteme open source."
     },
@@ -551,7 +569,7 @@
       "docsUrl": "https://hn.algolia.com/api",
       "ok": true,
       "count": 7,
-      "latencyMs": 400
+      "latencyMs": 1592
     },
     {
       "id": "github",
@@ -560,7 +578,7 @@
       "docsUrl": "https://docs.github.com/en/rest/search/search",
       "ok": true,
       "count": 8,
-      "latencyMs": 346
+      "latencyMs": 279
     },
     {
       "id": "hugging-face",
@@ -569,7 +587,7 @@
       "docsUrl": "https://huggingface.co/docs/hub/api",
       "ok": true,
       "count": 8,
-      "latencyMs": 125
+      "latencyMs": 65
     },
     {
       "id": "semantic-scholar",
@@ -587,7 +605,7 @@
       "docsUrl": "https://info.arxiv.org/help/api/user-manual.html",
       "ok": true,
       "count": 8,
-      "latencyMs": 121
+      "latencyMs": 4230
     },
     {
       "id": "gdelt",
