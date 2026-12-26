@@ -1,7 +1,151 @@
 {
-  "generatedAt": "2026-12-25T22:55:40.807Z",
+  "generatedAt": "2026-12-26T05:53:59.474Z",
   "sourceMode": "scheduled-static-json",
   "articles": [
+    {
+      "slug": "hacker-news-51056597",
+      "title": "Iran vows to destroy US AI infrastructure if war resumes",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "date": "2026-12-26",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de Iran vows to destroy US AI infrastructure if war resumes, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Iran vows to destroy US AI infrastructure if war resumes, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "hacker-news-51056347",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "date": "2026-12-26",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "hacker-news-51055998",
+      "title": "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
+      "category": "Outils",
+      "source": "Hacker News",
+      "sourceUrl": "https://hn.algolia.com/",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "date": "2026-12-26",
+      "readTime": "3 min",
+      "summary": "Discussion technique autour de Rabbit R1 gets a 'rebirth' with OS3 software overhaul, reperee dans la communaute Hacker News.",
+      "body": "Discussion technique autour de Rabbit R1 gets a 'rebirth' with OS3 software overhaul, reperee dans la communaute Hacker News.",
+      "tags": [
+        "hacker-news",
+        "tech",
+        "discussion"
+      ],
+      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
+    },
+    {
+      "slug": "github-1048065319",
+      "title": "thedotmack/claude-mem",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "date": "2026-12-26",
+      "readTime": "3 min",
+      "summary": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw...",
+      "body": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw...",
+      "tags": [
+        "github",
+        "open-source",
+        "124168-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "github-688164459",
+      "title": "harvard-edge/cs249r_book",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/harvard-edge/cs249r_book",
+      "date": "2026-12-26",
+      "readTime": "3 min",
+      "summary": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
+      "body": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
+      "tags": [
+        "github",
+        "open-source",
+        "30615-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "github-1016255018",
+      "title": "theexperiencecompany/gaia",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/theexperiencecompany/gaia",
+      "date": "2026-12-26",
+      "readTime": "3 min",
+      "summary": "Open-source, proactive, personal assistant for daily work and life",
+      "body": "Open-source, proactive, personal assistant for daily work and life",
+      "tags": [
+        "github",
+        "open-source",
+        "341-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "github-614765452",
+      "title": "Significant-Gravitas/AutoGPT",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "date": "2026-12-26",
+      "readTime": "3 min",
+      "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "body": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "tags": [
+        "github",
+        "open-source",
+        "188730-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
+    {
+      "slug": "github-629789089",
+      "title": "opengeos/segment-geospatial",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/opengeos/segment-geospatial",
+      "date": "2026-12-26",
+      "readTime": "3 min",
+      "summary": "A Python package for segmenting geospatial data with the Segment Anything Model (SAM)",
+      "body": "A Python package for segmenting geospatial data with the Segment Anything Model (SAM)",
+      "tags": [
+        "github",
+        "open-source",
+        "4257-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
+    },
     {
       "slug": "hacker-news-51047225",
       "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
@@ -19,42 +163,6 @@
         "discussion"
       ],
       "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "github-600596928",
-      "title": "LibreChat-AI/LibreChat",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/LibreChat-AI/LibreChat",
-      "date": "2026-12-25",
-      "readTime": "3 min",
-      "summary": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Sc...",
-      "body": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Sc...",
-      "tags": [
-        "github",
-        "open-source",
-        "48605-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-1048065319",
-      "title": "thedotmack/claude-mem",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/thedotmack/claude-mem",
-      "date": "2026-12-25",
-      "readTime": "3 min",
-      "summary": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw...",
-      "body": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw...",
-      "tags": [
-        "github",
-        "open-source",
-        "124143-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
       "slug": "hacker-news-51041719",
@@ -93,56 +201,38 @@
       "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
     },
     {
-      "slug": "hacker-news-51033022",
-      "title": "LLM that 96% more efficient and uses only 2.5W for 100 wps, ditches matmuls",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
-      "date": "2026-12-24",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de LLM that 96% more efficient and uses only 2.5W for 100 wps, ditches matmuls, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de LLM that 96% more efficient and uses only 2.5W for 100 wps, ditches matmuls, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "github-1191114524",
-      "title": "daniel3303/Equibles",
+      "slug": "github-1411256322",
+      "title": "iammrduncan/thermite",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/daniel3303/Equibles",
+      "url": "https://github.com/iammrduncan/thermite",
       "date": "2026-12-24",
       "readTime": "3 min",
-      "summary": "Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL financials, 13F holdings, insider & congressional trades, short interest, FRED, CFTC/CBOE and daily prices across 64 MCP tools. Equi...",
-      "body": "Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL financials, 13F holdings, insider & congressional trades, short interest, FRED, CFTC/CBOE and daily prices across 64 MCP tools. Equi...",
+      "summary": "Auto researching harness that burns through everything.",
+      "body": "Auto researching harness that burns through everything.",
       "tags": [
         "github",
         "open-source",
-        "260-stars"
+        "122-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
-      "slug": "github-1378970965",
-      "title": "Irsyadmr354/Lyceum",
+      "slug": "github-841370602",
+      "title": "potpie-ai/potpie",
       "category": "Open source",
       "source": "GitHub",
       "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/Irsyadmr354/Lyceum",
+      "url": "https://github.com/potpie-ai/potpie",
       "date": "2026-12-24",
       "readTime": "3 min",
-      "summary": "Lyceum: 47-line system prompt for every model. Four exclusions, zero hedging, complete builds",
-      "body": "Lyceum: 47-line system prompt for every model. Four exclusions, zero hedging, complete builds",
+      "summary": "Context Graph for AI Native SDLC",
+      "body": "Context Graph for AI Native SDLC",
       "tags": [
         "github",
         "open-source",
-        "129-stars"
+        "5822-stars"
       ],
       "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
@@ -291,114 +381,6 @@
       "impact": "Reference utile pour suivre les avancees de recherche avant leur diffusion produit."
     },
     {
-      "slug": "hacker-news-51030178",
-      "title": "Guidance: Use of AI in proceedings before the Employment Tribunals [pdf]",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf",
-      "date": "2026-12-23",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de Guidance: Use of AI in proceedings before the Employment Tribunals [pdf], reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de Guidance: Use of AI in proceedings before the Employment Tribunals [pdf], reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "hacker-news-51029041",
-      "title": "Gen Z Is Reacting to AI Slop with Visceral and Overwhelming Disgust",
-      "category": "Outils",
-      "source": "Hacker News",
-      "sourceUrl": "https://hn.algolia.com/",
-      "url": "https://futurism.com/artificial-intelligence/gen-z-disgust-ai-slop",
-      "date": "2026-12-23",
-      "readTime": "3 min",
-      "summary": "Discussion technique autour de Gen Z Is Reacting to AI Slop with Visceral and Overwhelming Disgust, reperee dans la communaute Hacker News.",
-      "body": "Discussion technique autour de Gen Z Is Reacting to AI Slop with Visceral and Overwhelming Disgust, reperee dans la communaute Hacker News.",
-      "tags": [
-        "hacker-news",
-        "tech",
-        "discussion"
-      ],
-      "impact": "Signal utile pour reperer les sujets IA qui interessent les developpeurs et fondateurs."
-    },
-    {
-      "slug": "github-1016255018",
-      "title": "theexperiencecompany/gaia",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/theexperiencecompany/gaia",
-      "date": "2026-12-23",
-      "readTime": "3 min",
-      "summary": "Proactive personal AI assistant you can self-host: inbox triage, calendar scheduling and follow-ups across Gmail, Outlook, Google Calendar, Slack and 30+ apps. Runs workflows on its own; chat from the web, desktop, Wh...",
-      "body": "Proactive personal AI assistant you can self-host: inbox triage, calendar scheduling and follow-ups across Gmail, Outlook, Google Calendar, Slack and 30+ apps. Runs workflows on its own; chat from the web, desktop, Wh...",
-      "tags": [
-        "github",
-        "open-source",
-        "341-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-93334582",
-      "title": "besoeasy/airlock",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/besoeasy/airlock",
-      "date": "2026-12-11",
-      "readTime": "3 min",
-      "summary": "Run multiple AI agents and untrusted code in isolation. One command spins up a disposable Podman container — your SSH keys, dotfiles, and env files stay safe.",
-      "body": "Run multiple AI agents and untrusted code in isolation. One command spins up a disposable Podman container — your SSH keys, dotfiles, and env files stay safe.",
-      "tags": [
-        "github",
-        "open-source",
-        "112-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-61916488",
-      "title": "HyperGAN/HyperGAN",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/HyperGAN/HyperGAN",
-      "date": "2026-12-11",
-      "readTime": "3 min",
-      "summary": "Composable GAN framework with api and user interface",
-      "body": "Composable GAN framework with api and user interface",
-      "tags": [
-        "github",
-        "open-source",
-        "1181-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
-      "slug": "github-40960931",
-      "title": "alexsosn/iOS_ML",
-      "category": "Open source",
-      "source": "GitHub",
-      "sourceUrl": "https://docs.github.com/en/rest/search/search",
-      "url": "https://github.com/alexsosn/iOS_ML",
-      "date": "2026-12-07",
-      "readTime": "3 min",
-      "summary": "List of Machine Learning, AI, NLP solutions for iOS. The most recent version of this article can be found on my blog.",
-      "body": "List of Machine Learning, AI, NLP solutions for iOS. The most recent version of this article can be found on my blog.",
-      "tags": [
-        "github",
-        "open-source",
-        "1427-stars"
-      ],
-      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
-    },
-    {
       "slug": "hugging-face-applied-artificial-intelligence-eurecat-terramind-v1-sar-tiny-sen1floods11",
       "title": "Applied-Artificial-Intelligence-Eurecat/TerraMind-v1-SAR-Tiny-Sen1Floods11",
       "category": "Modeles",
@@ -451,6 +433,24 @@
         "150-downloads"
       ],
       "impact": "Utile pour suivre les modeles qui bougent vite dans l ecosysteme open source."
+    },
+    {
+      "slug": "github-271677766",
+      "title": "alkalescent/hyperdrive",
+      "category": "Open source",
+      "source": "GitHub",
+      "sourceUrl": "https://docs.github.com/en/rest/search/search",
+      "url": "https://github.com/alkalescent/hyperdrive",
+      "date": "2026-12-01",
+      "readTime": "3 min",
+      "summary": "algorithmic trading using machine learning (AI / ML)",
+      "body": "algorithmic trading using machine learning (AI / ML)",
+      "tags": [
+        "github",
+        "open-source",
+        "161-stars"
+      ],
+      "impact": "A surveiller pour identifier les bibliotheques, frameworks et outils IA qui gagnent en traction."
     },
     {
       "slug": "hugging-face-aliai1225-udemy-artificialintelligencemasterclass",
@@ -551,7 +551,7 @@
       "docsUrl": "https://hn.algolia.com/api",
       "ok": true,
       "count": 7,
-      "latencyMs": 281
+      "latencyMs": 400
     },
     {
       "id": "github",
@@ -560,7 +560,7 @@
       "docsUrl": "https://docs.github.com/en/rest/search/search",
       "ok": true,
       "count": 8,
-      "latencyMs": 308
+      "latencyMs": 346
     },
     {
       "id": "hugging-face",
@@ -569,7 +569,7 @@
       "docsUrl": "https://huggingface.co/docs/hub/api",
       "ok": true,
       "count": 8,
-      "latencyMs": 96
+      "latencyMs": 125
     },
     {
       "id": "semantic-scholar",
@@ -587,7 +587,7 @@
       "docsUrl": "https://info.arxiv.org/help/api/user-manual.html",
       "ok": true,
       "count": 8,
-      "latencyMs": 116
+      "latencyMs": 121
     },
     {
       "id": "gdelt",
@@ -596,11 +596,11 @@
       "docsUrl": "https://www.gdeltproject.org/data.html",
       "ok": false,
       "count": 0,
-      "error": "GDELT returned HTTP 429"
+      "error": "fetch failed"
     }
   ],
   "errors": [
     "Semantic Scholar: Semantic Scholar returned HTTP 429",
-    "GDELT: GDELT returned HTTP 429"
+    "GDELT: fetch failed"
   ]
 }
